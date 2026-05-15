@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_news"
+        android:title="News"
+        android:icon="@android:drawable/ic_menu_info_details"/>
+
+    <item
+        android:id="@+id/nav_success"
+        android:title="Success"
+        android:icon="@android:drawable/star_big_on"/>
+
+    <item
+        android:id="@+id/nav_expert"
+        android:title="Ask Expert"
+        android:icon="@android:drawable/ic_menu_help"/>
+
+</menu>

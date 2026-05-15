@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style
+        name="Base.Theme.RaithaVartha"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">
+            @android:color/transparent
+        </item>
+
+        <!-- Bottom navigation system bar -->
+        <item name="android:navigationBarColor">
+            @color/bg
+        </item>
+
+    </style>
+
+    <style
+        name="Theme.RaithaVartha"
+        parent="Base.Theme.RaithaVartha" />
+
+</resources>
